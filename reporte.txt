@@ -1,0 +1,15 @@
+REPORTE GENERAL
+--------------------------------------------------
+RESUMEN DEL INVENTARIO
+Productos registrados: 11
+Unidades totales: 105
+Productos disponibles: 8
+Productos con bajo stock: 3
+Productos agotados: 0
+Valor del inventario: 1410499.95
+
+RESUMEN DE VENTAS
+Cantidad de ventas: 1
+Subtotal acumulado: 55000.00
+IVA recaudado: 7150.00
+Total vendido: 62150.00

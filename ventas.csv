@@ -1,0 +1,2 @@
+numero_factura,fecha,codigo_producto,cantidad,subtotal,impuestos,total
+1,28/11/2026,P-002,2,55000.0,7150.0,62150.0
